@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Conference ticket generator</title>
+    <style>
+      .attribution {
+        font-size: 11px;
+        text-align: center;
+      }
+      .attribution a {
+        color: hsl(228, 45%, 44%);
+      }
+    </style>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="image-container">
+      <div class="svg-image">
+        <img src="assets/images/pattern-lines.svg" alt="" />
+      </div>
+      <div class="svg-image">
+        <img src="assets/images/pattern-squiggly-line-top.svg" alt="" />
+      </div>
+      <div class="svg-image">
+        <img
+          src="assets/images/pattern-squiggly-line-bottom-desktop.svg"
+          alt=""
+        />
+      </div>
+      <div class="svg-image">
+        <img src="assets/images/pattern-circle.svg" alt="" />
+      </div>
+      <div class="svg-image">
+        <img src="assets/images/pattern-circle.svg" alt="" />
+      </div>
+      <div class="content-container">
+        <div id="form-container" class="form-container">
+          <img src="assets/images/logo-full.svg" alt="" class="logo" />
+          <div class="headings">
+            <h1>Your Journey to Coding Conf 2025 Starts Here!</h1>
+            <p>Secure your spot at next year's biggest coding conference.</p>
+          </div>
+
+          <form id="ticket-form">
+            <div class="form-item">
+              <label for="file-input">Upload Avatar</label>
+              <div id="drop-area" class="drop-area">
+                <div id="upload-box" class="upload-box">
+                  <input
+                    type="file"
+                    id="file-input"
+                    class="file-input"
+                    accept="image/png, image/jpeg"
+                  />
+                  <img
+                    src="assets/images/icon-upload.svg"
+                    alt=""
+                    id="uploaded-image"
+                    class="uploaded-image"
+                  />
+                  <div id="message-action" class="message-action">
+                    Drag and drop or click to upload
+                  </div>
+                  <div id="file-actions" class="file-actions">
+                    <button type="button" id="remove-image">
+                      Remove image
+                    </button>
+                    <button type="button" id="change-image">
+                      Change image
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <p id="upload-hint" class="upload-hint">
+                <!-- svg icon -->
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  fill="none"
+                  viewBox="0 0 16 16"
+                >
+                  <path
+                    stroke="hsl(7, 88%, 67%)"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M2 8a6 6 0 1 0 12 0A6 6 0 0 0 2 8Z"
+                  />
+                  <path
+                    fill="hsl(7, 88%, 67%)"
+                    d="M8.004 10.462V7.596ZM8 5.57v-.042Z"
+                  />
+                  <path
+                    stroke="hsl(7, 88%, 67%)"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M8.004 10.462V7.596M8 5.569v-.042"
+                  />
+                </svg>
+                Upload your photo (JPG or PNG, max size: 500KB).
+              </p>
+            </div>
+            <div class="form-item">
+              <label for="full-name" class="full-name">Full Name</label>
+              <input type="text" id="full-name" class="required" />
+              <p class="hint">
+                <!-- svg icon -->
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  fill="none"
+                  viewBox="0 0 16 16"
+                >
+                  <path
+                    stroke="hsl(7, 88%, 67%)"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M2 8a6 6 0 1 0 12 0A6 6 0 0 0 2 8Z"
+                  />
+                  <path
+                    fill="hsl(7, 88%, 67%)"
+                    d="M8.004 10.462V7.596ZM8 5.57v-.042Z"
+                  />
+                  <path
+                    stroke="hsl(7, 88%, 67%)"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M8.004 10.462V7.596M8 5.569v-.042"
+                  />
+                </svg>
+                Please Enter Your Full Name
+              </p>
+            </div>
+            <div class="form-item">
+              <label for="email" class="email">Email Address</label>
+              <input
+                type="email"
+                id="email"
+                class="required"
+                placeholder=" example@email.com"
+              />
+              <p class="hint">
+                <!-- svg icon -->
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  fill="none"
+                  viewBox="0 0 16 16"
+                >
+                  <path
+                    stroke="hsl(7, 88%, 67%)"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M2 8a6 6 0 1 0 12 0A6 6 0 0 0 2 8Z"
+                  />
+                  <path
+                    fill="hsl(7, 88%, 67%)"
+                    d="M8.004 10.462V7.596ZM8 5.57v-.042Z"
+                  />
+                  <path
+                    stroke="hsl(7, 88%, 67%)"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M8.004 10.462V7.596M8 5.569v-.042"
+                  />
+                </svg>
+                Please Enter a Valid Email Address
+              </p>
+            </div>
+            <div class="form-item">
+              <label for="github-usr">Github Username</label>
+              <input
+                type="text"
+                id="github-usr"
+                class="required"
+                placeholder=" @yourusername"
+              />
+              <p class="hint">
+                <!-- svg icon -->
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  fill="none"
+                  viewBox="0 0 16 16"
+                >
+                  <path
+                    stroke="hsl(7, 88%, 67%)"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M2 8a6 6 0 1 0 12 0A6 6 0 0 0 2 8Z"
+                  />
+                  <path
+                    fill="hsl(7, 88%, 67%)"
+                    d="M8.004 10.462V7.596ZM8 5.57v-.042Z"
+                  />
+                  <path
+                    stroke="hsl(7, 88%, 67%)"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M8.004 10.462V7.596M8 5.569v-.042"
+                  />
+                </svg>
+                Please Enter a Valid Username
+              </p>
+            </div>
+            <button type="submit" id="generate-ticket" class="generate-ticket">
+              Generate My Ticket
+            </button>
+          </form>
+
+          <div class="display-data" id="display-data" style="display: none">
+            <img src="assets/images/logo-full.svg" alt="" class="logo" />
+            <div class="headings1">
+              <h1>
+                Congrats, <span id="header-name" class="gradient-text"></span>!
+                Your ticket is ready.
+              </h1>
+              <p>
+                We've emailed your ticket to
+                <span id="display-email" class="header-email"></span> and will
+                send updates in the run up to the event.
+              </p>
+            </div>
+          </div>
+          <div class="ticket-container" style="display: none">
+            <div class="logo">
+              <img src="assets/images/logo-mark.svg" alt="" />
+              Coding Conf
+            </div>
+            <p class="date">Jan 31, 2025 / Austin, TX</p>
+            <div class="ticket-user">
+              <img src="" alt="" id="display-user" />
+              <div class="user-info">
+                <span id="display-name"></span>
+                <div class="github-username">
+                  <img src="assets/images/icon-github.svg" alt="" />
+                  <span id="display-github"></span>
+                </div>
+              </div>
+            </div>
+            <p class="ticket-number">#01609</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="js/app.js"></script>
+  </body>
+</html>
